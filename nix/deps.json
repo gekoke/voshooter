@@ -1,0 +1,185 @@
+{
+ "!comment": "This is a nixpkgs Gradle dependency lockfile. For more details, refer to the Gradle section in the nixpkgs manual.",
+ "!version": 1,
+ "https://repo.maven.apache.org/maven2": {
+  "com/badlogicgames/gdx#gdx-backend-headless/1.9.14": {
+   "jar": "sha256-OnawVSAkOEpmv20IcsHN3zd3bkquHoskSumCztXxvPo=",
+   "pom": "sha256-cT31C/uDoLI2vSlCsduALLGaCbBRvKF4fQ9wkhBVkyw="
+  },
+  "com/badlogicgames/gdx#gdx-backend-lwjgl/1.9.14": {
+   "jar": "sha256-6yuWjGgfkTHcEEsnyplxMwWO/qTfb/HXuOJxStTcFQ4=",
+   "pom": "sha256-PCdpjCWwcaeycd1qnuAeQcqlJOblyQ7MBsloeN+Aer0="
+  },
+  "com/badlogicgames/gdx#gdx-box2d-parent/1.9.14": {
+   "pom": "sha256-RycqzvWus5dgFZB0Dm8g1gA5BFQelIVlS7nadGVlpmQ="
+  },
+  "com/badlogicgames/gdx#gdx-box2d-platform/1.9.14": {
+   "pom": "sha256-ciXBsykcElsjUhnQ06J/ePj+93peKCGissN0tbri8fQ="
+  },
+  "com/badlogicgames/gdx#gdx-box2d-platform/1.9.14/natives-desktop": {
+   "jar": "sha256-wflXnxMGWT8am8PnsP1qyOJBLXy446d+kBxkA4WpfD4="
+  },
+  "com/badlogicgames/gdx#gdx-box2d/1.9.14": {
+   "jar": "sha256-MjWaCt3MY0PcONtqSID2ZUAeWLGTtXgPh1Fs1/KIdrI=",
+   "pom": "sha256-9OSKjaMQGbZrUTLG1U8xn1vlZ/z5yB8tNg42yv8U57I="
+  },
+  "com/badlogicgames/gdx#gdx-bullet-platform/1.9.14": {
+   "pom": "sha256-qDaveKdm79Ipq6prEMKenh7uLfCJQ7P4U4GAVwcznDo="
+  },
+  "com/badlogicgames/gdx#gdx-bullet-platform/1.9.14/natives-desktop": {
+   "jar": "sha256-v2j1S/tT6xX3YYTa6QnPox4TlTcaxVP62zElks2auhU="
+  },
+  "com/badlogicgames/gdx#gdx-bullet/1.9.14": {
+   "jar": "sha256-3ftczYX+6YLQBLKgA8oAaA80UbOqmyf8VQ7ey3qnLrY=",
+   "pom": "sha256-Cpy65rdc3gOI1XsTUcM4P4mdFPlOgzoijCqVmJuHRno="
+  },
+  "com/badlogicgames/gdx#gdx-freetype-platform/1.9.14": {
+   "pom": "sha256-sN/bV2wCgPpH1CyiS30gRWPSMMe1IG9lkG5IOkiS3Gg="
+  },
+  "com/badlogicgames/gdx#gdx-freetype-platform/1.9.14/natives-desktop": {
+   "jar": "sha256-G2J15Nmy1gnEhEM4Z64NLNPo4yXFTHinGBaRu573GN8="
+  },
+  "com/badlogicgames/gdx#gdx-freetype/1.9.14": {
+   "jar": "sha256-IS1ONrng3zgrEdursvFqo1yS8Y3cD0HhpxLutXV/wDo=",
+   "pom": "sha256-bkePDz6tRuyXReolUXUIeB4rFVpWYg+E6b+eiHqwlRA="
+  },
+  "com/badlogicgames/gdx#gdx-parent/1.9.14": {
+   "pom": "sha256-h6oKFKRKVH7JbT9YSx1V8X5ZpGBN2QBOJs9mbRfd+Yo="
+  },
+  "com/badlogicgames/gdx#gdx-platform/1.9.14": {
+   "pom": "sha256-up18hHNtkuCscKs818NsVVUAkWpKWi5wqZeFrQX0V7M="
+  },
+  "com/badlogicgames/gdx#gdx-platform/1.9.14/natives-desktop": {
+   "jar": "sha256-Z6TyAdLoruuhouFjHE/jSbOMkqB723N7Kjz+ls+XDzM="
+  },
+  "com/badlogicgames/gdx#gdx-tools/1.9.14": {
+   "jar": "sha256-U2IL9yMNs0xcjVZqTLoMQ5CLUT84DWH44qGWUf3NEfI=",
+   "pom": "sha256-3KW9N/4EAcyrcqD/H3FIVIIlrotCBHQRuvyAyeH6rT0="
+  },
+  "com/badlogicgames/gdx#gdx/1.9.14": {
+   "jar": "sha256-l8H6l5zVNWf22SyBlo5jrJV01gzRG6Dt94H0fRqX2o0=",
+   "pom": "sha256-0mPgxju2cXr8oAu5bs6ppOtIxclMe6PvIELtiFFPK2U="
+  },
+  "com/badlogicgames/jlayer#jlayer/1.0.1-gdx": {
+   "jar": "sha256-qrze3C4/pBxOE4hwUj10MzfxiZMQgGMLoaIoVTjNAPs=",
+   "pom": "sha256-nGCRe2JnOIvFeWpSDswPF8ed2hVGUM0FQdTEE4ghv0k="
+  },
+  "com/esotericsoftware#jsonbeans/0.7": {
+   "jar": "sha256-4djjcIYFo/MDEBYgOVbKcRoKAxybK0qbN8ELAS4u4L0=",
+   "pom": "sha256-S5UksiRu/NbZ6EulNjnSUVPAvrq2GjI4xnaLpMcjx60="
+  },
+  "com/esotericsoftware#kryonet/2.22.0-RC1": {
+   "jar": "sha256-j2Sq1uOn1jJQmSLbkjDVAJzEsBrjEh/tqzlHZlr2zp0=",
+   "pom": "sha256-0AgZ8KzEqOe00r46JS+6DSfMbaKU4Q9Yph9W8L4Rk/8="
+  },
+  "com/esotericsoftware/kryo#kryo/2.24.0": {
+   "jar": "sha256-flazLGNQWPmqKCD4iRmrcC0CnLzRUoXamZLjbMCuUvI=",
+   "pom": "sha256-H3LlOjNreSBg0D/fl9vK4POWOn0PgsFQe6uLOc+HsBk="
+  },
+  "com/esotericsoftware/minlog#minlog/1.2": {
+   "jar": "sha256-pnjLGqj10D2QHJksdXQYQdmKm8PVXa0C6E1lMVxOYPI=",
+   "pom": "sha256-rwGhKjMptoH96zosJo/gbNt9c4fDtwz82WwwnaD2d6I="
+  },
+  "net/java/jinput#jinput-platform/2.0.5": {
+   "pom": "sha256-uidZc2Wuhag2wfUYGZA2aLShp0kOOeUwYzzIp7QLVQA="
+  },
+  "net/java/jinput#jinput-platform/2.0.5/natives-linux": {
+   "jar": "sha256-GrTRlCd4FrYQUlPSJMjGnxttcgaQ7+fIXzzohPDqJz0="
+  },
+  "net/java/jinput#jinput-platform/2.0.5/natives-osx": {
+   "jar": "sha256-FxAksA+adDuSOItIcz3DD9P206faT2b5ghUx+88aoHQ="
+  },
+  "net/java/jinput#jinput-platform/2.0.5/natives-windows": {
+   "jar": "sha256-JK+9Xh+rF9pX0WpNPxnVPzYVXvRqmXZIQgGku5ciKH8="
+  },
+  "net/java/jinput#jinput/2.0.5": {
+   "jar": "sha256-ebWk9YKeGkmkFXEff7jrW5rSLe+nKSn9otqW7DDT8Bg=",
+   "pom": "sha256-MZnVR8EnXoBuDHvhnpDcsA2VYew7MfsueA4S19h4WBA="
+  },
+  "net/java/jutils#jutils/1.0.0": {
+   "jar": "sha256-wzNP85zwqztUklYZEBBUyQCYt8czseeDTHt15MQehKU=",
+   "pom": "sha256-rwnq1OskFHPn7E0VKpGnIuoJpxeiAuIOSzherDIXt9Y="
+  },
+  "org/jacoco#org.jacoco.agent/0.8.13": {
+   "jar": "sha256-nbPJ1ddPqHCyYbZKMIJBLhvW4i6fqY9HN7G/+K+cxk0=",
+   "pom": "sha256-auuUf988z1Qlydq41oPWu+MPCSjEWnAuYlWMblXmRLc="
+  },
+  "org/jacoco#org.jacoco.ant/0.8.13": {
+   "jar": "sha256-ZDS4VS/z0OSi+70Tpu+xJODJykU4F8YsA96DkNh//RE=",
+   "pom": "sha256-I4tCPVxuZQ9LQPF1T42iYQDHpzYz5d1RKIxzgHRj744="
+  },
+  "org/jacoco#org.jacoco.build/0.8.13": {
+   "pom": "sha256-mUw64c/KZ2WWj+Pt5PN5mGrrLn61GiAUyqSgnXGo9KM="
+  },
+  "org/jacoco#org.jacoco.core/0.8.13": {
+   "jar": "sha256-UUwj32z9AV19g8EKeS41q2int+gvPWo6RIF2LBMuM6k=",
+   "pom": "sha256-73/2F3zZcB1QXv6C9N1P6l5fcssEesK088qitBbaD08="
+  },
+  "org/jacoco#org.jacoco.report/0.8.13": {
+   "jar": "sha256-gTMoCgqkQ1i+nRNrUjcDQvRVzLlEquB0OCIKd2YleKI=",
+   "pom": "sha256-EBBlOpAAx+qoVqJx+E0HH/Rt6nojdbhKitmiOz5lPOg="
+  },
+  "org/jcraft#jorbis/0.0.17": {
+   "jar": "sha256-4GfymjcBQmtn7ZcwNpScbljKW7U+73JAsuceKG0lKp4=",
+   "pom": "sha256-GN47DZMq+Zgy202DL2g1B/vdWgsMJN1oDoTOb1cYLiQ="
+  },
+  "org/jetbrains#annotations/20.1.0": {
+   "jar": "sha256-7cjj7JeWpfQcGuRLLTGFB+5qwSEvEh2T0zaZs9Cv9jg=",
+   "pom": "sha256-RKoM0kV47KB8dgMdQsQv+8rmHOwxMFdeIxlparBUgQQ="
+  },
+  "org/lwjgl/lwjgl#lwjgl-platform/2.9.3": {
+   "pom": "sha256-nDHMj8YNGCqTE3mllKRBsr3Y3it+I3dVgGO6CRfSH0Q="
+  },
+  "org/lwjgl/lwjgl#lwjgl-platform/2.9.3/natives-linux": {
+   "jar": "sha256-veHBUSXWaPShor6ZbI5MwbKZdIgD/o/pzTZ9TfpMBSo="
+  },
+  "org/lwjgl/lwjgl#lwjgl-platform/2.9.3/natives-osx": {
+   "jar": "sha256-p+BylNo+tvZ0fC7dTMQ/iTagqhuMa+VlLovsYgRWGew="
+  },
+  "org/lwjgl/lwjgl#lwjgl-platform/2.9.3/natives-windows": {
+   "jar": "sha256-fU3ZW+4GTZHhEQkYsKf2OlKU4v2aSIM6E9N9aMnAbSM="
+  },
+  "org/lwjgl/lwjgl#lwjgl/2.9.3": {
+   "jar": "sha256-Un1Qn2ATLlsmU8f8D4zymdb2mPSoATNCvvR3BdxX7T8=",
+   "pom": "sha256-G70Iq2gdmAEhkgaxeLk5UyJCObMH0Jmfzmjp6TuEHCc="
+  },
+  "org/lwjgl/lwjgl#lwjgl_util/2.9.3": {
+   "jar": "sha256-b0omE4ThaIozWUIO/OUnXIaTuCKoxuqh4g1cwSalFXE=",
+   "pom": "sha256-kbSUgaoABOl/rkwrHMBwtKxyARQHH2Cza4TL1hSrRPk="
+  },
+  "org/lwjgl/lwjgl#parent/2.9.3": {
+   "pom": "sha256-VIRNsV5A2qGAOCwqidyi0STfAizIZ+Lkxax4fqfaVFA="
+  },
+  "org/objenesis#objenesis-parent/2.1": {
+   "pom": "sha256-NDsaMJNBDj+ybGaZhCOrOJw6dEHNGohZvTJ90VtHmqQ="
+  },
+  "org/objenesis#objenesis/2.1": {
+   "jar": "sha256-x0MwzGuAbIBP0350SHtP5dfCdQxeFfvG76E73uG974A=",
+   "pom": "sha256-QFTxhhN+O4SafCPJ6EbNV9ii/jLBfUxivUIFEtdMPT8="
+  },
+  "org/ow2#ow2/1.5.1": {
+   "pom": "sha256-Mh3bt+5v5PU96mtM1tt0FU1r+kI5HB92OzYbn0hazwU="
+  },
+  "org/ow2/asm#asm-bom/9.8": {
+   "pom": "sha256-DaHcsibmzf2ttNrFkZFruRe1c3RnTZG9LxMAMTe0FSA="
+  },
+  "org/ow2/asm#asm-commons/9.8": {
+   "jar": "sha256-MwGhwctMWfzFKSZI2sHXxa7UwPBn376IhzuM3+d0BPQ=",
+   "pom": "sha256-95PnjwH3A3F9CUcuVs3yEv4piXDIguIRbo5Un7bRQMI="
+  },
+  "org/ow2/asm#asm-tree/9.8": {
+   "jar": "sha256-FLeIDLfIXu0QHicQQy/D/7gydVMqaolNxMQJXUmtWfE=",
+   "pom": "sha256-cUnn+qDhkSlvh5ru2SCciULTmPBpjSzKGpxijy4qj3c="
+  },
+  "org/ow2/asm#asm/9.8": {
+   "jar": "sha256-h26raoPa7K1cpn65/KuwY8l7WuuM8fynqYns3hdSIFE=",
+   "pom": "sha256-wTZ8O7OD12Gef3l+ON91E4hfLu8ErntZCPaCImV7W6o="
+  },
+  "org/sonatype/oss#oss-parent/5": {
+   "pom": "sha256-FnjUEgpYXYpjATGu7ExSTZKDmFg7fqthbufVqH9SDT0="
+  },
+  "org/sonatype/oss#oss-parent/7": {
+   "pom": "sha256-tR+IZ8kranIkmVV/w6H96ne9+e9XRyL+kM5DailVlFQ="
+  }
+ }
+}
